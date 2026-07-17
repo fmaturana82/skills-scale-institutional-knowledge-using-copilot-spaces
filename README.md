@@ -1,6 +1,6 @@
 # Guía de Gestión de Proyectos — OctoAcme
 
-Este repositorio centraliza procesos de gestión de proyectos para que el equipo trabaje con criterios comunes, reduzca dependencias de conocimiento tácito y mejore la ejecución de forma continua.
+Este repositorio centraliza procesos de gestión de proyectos para que el equipo trabaje con criterios comunes, reduzca dependencias de conocimiento tácito y mejore la ejecución de forma continua 2026.
 
 ## Objetivo
 
